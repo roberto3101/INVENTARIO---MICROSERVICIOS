@@ -1,0 +1,27 @@
+{
+  "name": "inventory-system-backend",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Inventario - Backend con Microservicios",
+  "scripts": {
+    "install-all": "cd auth-service && npm install && cd ../inventory-service && npm install",
+    "auth": "cd auth-service && npm run dev",
+    "inventory": "cd inventory-service && npm run dev",
+    "dev": "concurrently \"npm run auth\" \"npm run inventory\"",
+    "start-auth": "cd auth-service && npm start",
+    "start-inventory": "cd inventory-service && npm start"
+  },
+  "keywords": [
+    "inventory",
+    "microservices",
+    "nodejs",
+    "mysql"
+  ],
+  "author": "CIBERTEC",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2"
+  }
+}
